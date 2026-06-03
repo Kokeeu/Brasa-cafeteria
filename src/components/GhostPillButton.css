@@ -1,0 +1,16 @@
+.ghost-pill {
+  display: inline-block;
+  background: transparent;
+  color: var(--color-warm-cream);
+  border: 1px solid var(--color-warm-cream);
+  border-radius: var(--radius-buttons-rounded);
+  padding: var(--spacing-8) var(--spacing-18);
+  font-size: 12px;
+  font-weight: var(--font-weight-regular);
+  transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.ghost-pill:hover {
+  border-color: var(--color-burnt-sienna);
+  color: var(--color-burnt-sienna);
+}
